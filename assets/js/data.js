@@ -22,7 +22,7 @@ window.OUTPUTS = [
   { c: "project", en: ["Proposal — Expanding Guangzhou’s “Small and Beautiful”", "Led content development with a colleague"], ko: ["제안서 — 광저우 ‘Small and Beautiful’ 확대", "동료와 함께 내용 작성"] },
   { c: "project", en: ["Proposal — Wig Ventilation Programme, Jabodetabek", "From initial research to sustainability strategy"], ko: ["제안서 — 자카르타 수도권 가발 제작 훈련 프로그램", "기초 조사부터 지속가능성 전략까지"] },
   { c: "project", en: ["Presentation deck for the Secretary-General — Small and Beautiful", "Made independently"], ko: ["사무총장 보고용 발표자료 — Small and Beautiful", "단독 제작"] },
-  { c: "project", en: ["AGMF 2026 Programme Book", "Contributed"], ko: ["AGMF 2026 프로그램북", "제작 참여"] },
+  { c: "project", en: ["AGMF 2026 Programme Book", "Wrote the introduction; contributed"], ko: ["AGMF 2026 프로그램북", "서문 작성, 제작 참여"] },
   { c: "project", en: ["AGMF & MGMAC 2026 Proceedings", "Structure and drafting"], ko: ["AGMF·MGMAC 2026 결과보고서", "구성·작성"] },
   { c: "project", en: ["ACV 2045 launch video", "Concept to final cut; screened in Manila"], ko: ["ACV 2045 런칭 영상", "기획·편집, 마닐라 포럼에서 상영"] },
   { c: "project", en: ["AGMF 2026 Mayor Video", "Final edit"], ko: ["AGMF 2026 시장·주지사 영상", "편집 마무리"] },
