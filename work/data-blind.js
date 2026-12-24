@@ -116,6 +116,9 @@ window.EVENTS = [
 ];
 
 window.NOTES = [
+  { img: "blind/asean-day-booth.jpg", date: "2026-08-08", wide: true,
+    en: ["59th ASEAN Day, ASEAN HQ", "Made the AGMF booth games and props, then ran the booth."],
+    ko: ["제59회 아세안의 날, 아세안 본부", "AGMF 부스 게임과 소품 제작, 부스 운영."] },
   { img: "blind/youth-exchange.jpg", date: "2026-08-28", wide: true,
     en: ["Korea–Indonesia Youth Culture Exchange", "Wrote the bilingual MC script and hosted the event."],
     ko: ["한-인니 청년 문화교류", "한영 MC 대본 작성, 사회."] },

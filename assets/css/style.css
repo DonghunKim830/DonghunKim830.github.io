@@ -486,3 +486,6 @@ footer .wrap { color: color-mix(in srgb, var(--paper) 55%, transparent); }
   .contact-actions .btn { width: 100%; justify-content: center; }
 }
 .nav .lang a { font-size: 12px; }
+
+/* selected text stays readable on the dark bands */
+.top ::selection, .feature ::selection, .contact ::selection, footer ::selection { background: var(--paper); color: var(--ink); }
