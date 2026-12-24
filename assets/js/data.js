@@ -49,7 +49,7 @@ window.OUTPUTS = [
   { c: "scripts", en: ["MC script — AGMF & MGMAC 2026", "Drafted"], ko: ["MC 대본 — AGMF·MGMAC 2026", "작성"] },
   { c: "scripts", en: ["MC script — 5th UMCI Dialogue", "Drafted"], ko: ["MC 대본 — 제5차 UMCI 대화", "작성"] },
   { c: "scripts", en: ["Bilingual MC script — Korea–Indonesia Youth Culture Exchange", "Wrote it, then hosted the event"], ko: ["한영 MC 대본 — 한-인니 청년 문화교류", "대본 작성 후 직접 사회"] },
-  { c: "scripts", en: ["Remarks for the Korean Minister and Consul General", "Drafted; revised with supervisor"], ko: ["주인도네시아 한국대사관 공사 겸 총영사 축사", "작성, 슈퍼바이저와 수정"] },
+  { c: "scripts", en: ["Remarks for the Minister and Consul General, Embassy of the Republic of Korea in Indonesia", "Drafted; revised with supervisor"], ko: ["주인도네시아 한국대사관 공사 겸 총영사 축사", "작성, 슈퍼바이저와 수정"] },
 
   /* ---- social media (9) ---- */
   { c: "social", link: IG + "DdT1DrYD-EB/", en: ["UCLG ASPAC — 5th UMCI Dialogue", "Poster and caption"], ko: ["UCLG ASPAC — 제5차 UMCI 대화", "포스터·캡션"] },
