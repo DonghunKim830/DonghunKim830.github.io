@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>결과물 포트폴리오</title>
+<title>자카르타 6개월 — 결과물 포트폴리오</title>
 <meta name="robots" content="noindex, nofollow">
 <link rel="alternate" hreflang="en" href="en/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23161513'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23f7f6f2'/%3E%3C/svg%3E">
@@ -15,8 +15,22 @@
 <style>
 .blind-note { display: flex; gap: 14px; align-items: baseline; margin: 0 0 26px; padding: 12px 16px; border: 1px solid var(--ink); font-size: 14.5px; line-height: 1.6; }
 .blind-note b { font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: .12em; background: var(--ink); color: var(--paper); padding: 3px 8px; flex: none; }
-.hero-grid .name em { white-space: nowrap; }
-.hero-grid .name-ko { letter-spacing: .02em; }
+.hero-grid .name { font-size: clamp(44px, 7.4vw, 120px); line-height: .92; }
+.hero-grid .name em { display: block; padding-left: .5em; white-space: nowrap; }
+.hero-grid .name-ko { letter-spacing: .02em; margin-top: 22px; }
+.toc { grid-column: 9 / 13; grid-row: 2 / 5; align-self: start; border-top: 1px solid var(--ink); }
+.toc .toc-h { display: block; font-family: var(--mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--mute); padding: 10px 0 6px; }
+.toc ol { list-style: none; margin: 0; padding: 0; }
+.toc a { display: grid; grid-template-columns: 2.4em 1fr; padding: 8px 0 9px; border-bottom: 1px solid var(--rule); text-decoration: none; color: inherit; }
+.toc .n { font-family: var(--mono); font-size: 11px; color: var(--mute); padding-top: 4px; }
+.toc b { font-weight: 600; font-size: 15.5px; letter-spacing: -.01em; }
+.toc small { grid-column: 2; font-size: 12.5px; color: var(--mute); margin-top: 2px; }
+.toc a:hover b { text-decoration: underline; text-underline-offset: 3px; }
+.about-photos { align-items: start; }
+.about-photos img { width: 100%; height: clamp(300px, 34vw, 500px); object-fit: cover; }
+@media (max-width: 1000px) { .hero-grid .name { font-size: clamp(44px, 12.4vw, 110px); } .about-photos img { height: auto; aspect-ratio: 4 / 3; } }
+@media (max-width: 980px) { .toc { grid-column: 1 / -1; grid-row: auto; order: 10; margin-top: 40px; } }
+@media (max-width: 720px) { .toc { display: none; } }
 </style>
 </head>
 <body data-base="../">
@@ -24,7 +38,7 @@
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top">Work samples<i>.</i></a>
+    <a class="brand" href="#top">Six Months in Jakarta<i>.</i></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav">메뉴</button>
     <nav class="nav" id="nav">
       <a href="#agmf">AGMF 2026</a>
@@ -43,7 +57,19 @@
     <div class="wrap"><p class="blind-note"><b>BLIND</b><span>블라인드 채용 기준에 맞춰 이름, 사진, 학교명, 나이·출신지역을 알 수 있는 정보, 연락처를 모두 뺀 버전입니다.</span></p></div>
     <div class="wrap hero-grid">
       <div class="kicker mono"><span>Portfolio — 2026</span><span>행정학 · 지방정부 · 국제협력</span></div>
-      <h1 class="name">Work<em>Samples<span class="dot">.</span></em><span class="name-ko">결과물 포트폴리오</span></h1>
+      <h1 class="name">Six Months<em>in Jakarta<span class="dot">.</span></em><span class="name-ko">UCLG ASPAC 사무국 인턴 6개월, 결과물 포트폴리오</span></h1>
+      <nav class="toc" aria-label="목차">
+        <span class="toc-h">목차</span>
+        <ol>
+          <li><a href="#agmf"><span class="n">01</span><b>AGMF 2026, 마닐라</b><small>런칭 영상 · 배너 · 범퍼 슬라이드</small></a></li>
+          <li><a href="#events"><span class="n">02</span><b>행사 9개</b><small>준비부터 마무리까지</small></a></li>
+          <li><a href="#notes"><span class="n">03</span><b>현장 사진</b><small>날짜순 기록</small></a></li>
+          <li><a href="#comms"><span class="n">04</span><b>홍보</b><small>기사 · 보도자료 · SNS</small></a></li>
+          <li><a href="#projects"><span class="n">05</span><b>프로젝트 · 연구</b><small>제안서와 정책 페이퍼</small></a></li>
+          <li><a href="#index"><span class="n">06</span><b>전체 목록</b><small>결과물 55개</small></a></li>
+          <li><a href="#about"><span class="n">07</span><b>소개</b><small>경력 · 학력 · 자격</small></a></li>
+        </ol>
+      </nav>
       <p class="lede">행정학을 공부하고 있습니다. 2026년 7월부터 12월까지 자카르타의 UCLG ASPAC 사무국에서 인턴으로 일하며 행사 운영, 기관 문서 작성, 정책 연구를 맡았습니다.</p>
       <div class="cta">
         <a class="btn" href="#agmf">작업 보기 ↓</a>
