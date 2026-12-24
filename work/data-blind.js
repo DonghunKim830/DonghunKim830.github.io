@@ -116,15 +116,6 @@ window.EVENTS = [
 ];
 
 window.NOTES = [
-  { img: "blind/kalibaru.jpg", date: "2026-07-24", wide: true,
-    en: ["Kalibaru Hub, North Jakarta", "Site visit with the team: community circular economy and mussel-shell waste reuse."],
-    ko: ["칼리바루 허브, 북자카르타", "팀과 함께 간 현장방문. 주민이 꾸려가는 순환경제, 홍합 껍데기 재활용."] },
-  { img: "blind/depok-lab.jpg", date: "2026-07-29",
-    en: ["Solution Lab on Waste Management, Depok", "Event support, stage management and photography."],
-    ko: ["폐기물 관리 솔루션 랩, 데폭", "행사 지원, 무대 운영, 사진 기록."] },
-  { img: "blind/asean-day.jpg", date: "2026-08-08", wide: true,
-    en: ["59th ASEAN Day, ASEAN HQ", "Made the AGMF booth games and props, then ran the booth."],
-    ko: ["제59회 아세안의 날, 아세안 본부", "AGMF 부스 게임과 소품 제작, 부스 운영."] },
   { img: "blind/youth-exchange.jpg", date: "2026-08-28", wide: true,
     en: ["Korea–Indonesia Youth Culture Exchange", "Wrote the bilingual MC script and hosted the event."],
     ko: ["한-인니 청년 문화교류", "한영 MC 대본 작성, 사회."] },
@@ -134,9 +125,6 @@ window.NOTES = [
   { img: "acv-platform.jpg", date: "2026-09-16",
     en: ["ACV 2045 Localization Platform", "The monitoring and evaluation platform introduced at the same meeting."],
     ko: ["ACV 2045 현지화 플랫폼", "같은 회의에서 소개된 모니터링·평가 플랫폼."] },
-  { img: "blind/umci.jpg", date: "2026-09-17",
-    en: ["5th UMCI Dialogue", "Setup and notes, then the article and thank-you letters."],
-    ko: ["제5차 UMCI 대화", "세팅, 회의록, 기사, 감사 서한."] },
   { img: "ciliwung-room.jpg", date: "2026-09-29",
     en: ["Ciliwung River FGD", "Seating, the attendance list and the poster; slides and bumpers on the day."],
     ko: ["칠리웅강 FGD", "좌석 배치, 참석자 명단, 포스터. 당일 슬라이드·범퍼 운영."] },
@@ -146,13 +134,7 @@ window.NOTES = [
   { img: "embassy.jpg", date: "2026-11-17",
     en: ["Embassy of the Republic of Korea", "Institutional visit, at the invitation of the Minister and Consul General."],
     ko: ["주인도네시아 대한민국 대사관", "공사 겸 총영사 초청으로 방문."] },
-  { img: "blind/bogor.jpg", date: "2026-11-26",
-    en: ["Bogor site visit", "Women-led batik and community waste management. I led the report."],
-    ko: ["보고르 현장방문", "여성들이 운영하는 바틱 공방과 마을 폐기물 관리. 보고서 작성."] },
   { img: "ascco.jpg", date: "2026-12-03",
     en: ["18th ASCCO, ASEAN Secretariat", "Attended with the Secretary-General; notes, photos, article."],
     ko: ["제18차 ASCCO, 아세안 사무국", "사무총장 수행. 회의록, 사진, 기사."] },
-  { img: "blind/selfie-students.jpg", date: "2026-12-04", wide: true,
-    en: ["SMPN 1 Depok", "Classroom activities with the students."],
-    ko: ["데폭 제1중학교", "학생들과 교실 활동."] }
 ];
