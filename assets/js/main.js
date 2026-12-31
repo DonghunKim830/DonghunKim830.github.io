@@ -2,8 +2,8 @@
   var lang = document.documentElement.lang === "ko" ? "ko" : "en";
   var base = document.body.getAttribute("data-base") || "";
   var L = {
-    en: { all: "All", read: "Open ↗", months: ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"] },
-    ko: { all: "전체", read: "보기 ↗", months: ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"] }
+    en: { all: "All", read: "Open ↗", open: "Open all", close: "Close all", months: ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"] },
+    ko: { all: "전체", read: "보기 ↗", open: "모두 펼치기", close: "모두 접기", months: ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"] }
   }[lang];
 
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
@@ -43,6 +43,28 @@
         rows.forEach(function (r) { r.hidden = !(k === "all" || r.getAttribute("data-c") === k); });
       });
       filters.appendChild(b);
+    });
+  }
+
+  /* ---- folded index: one group per category ---- */
+  var folds = document.getElementById("folds");
+  if (folds && window.OUTPUTS) {
+    var num = 0;
+    folds.innerHTML = Object.keys(CATS).map(function (k) {
+      var list = OUTPUTS.filter(function (o) { return o.c === k; });
+      return '<details class="fold"><summary>' + esc(CATS[k][lang]) + ' <span class="cnt">' + list.length + '</span></summary><ol class="out">' +
+        list.map(function (o) {
+          num += 1;
+          return '<li><span class="n">' + String(num).padStart(2, "0") + '</span><span class="t">' + esc(o[lang][0]) + '</span><span class="r">' + esc(o[lang][1]) + "</span>" +
+            (o.link ? '<a href="' + o.link + '" target="_blank" rel="noopener">' + L.read + "</a>" : "") + "</li>";
+        }).join("") + "</ol></details>";
+    }).join("");
+    var foldAll = document.getElementById("fold-all");
+    var isOpen = false;
+    foldAll.addEventListener("click", function () {
+      isOpen = !isOpen;
+      folds.querySelectorAll("details").forEach(function (x) { x.open = isOpen; });
+      foldAll.textContent = isOpen ? L.close : L.open;
     });
   }
 
